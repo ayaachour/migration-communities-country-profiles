@@ -1,0 +1,17 @@
+indicator,countries_with_value,pct_of_93,used_nearby_year,validation_only
+life_expectancy_years,93,100.0,0,False
+rural_pop_pct,93,100.0,0,False
+unemployment_pct,93,100.0,0,False
+population,93,100.0,0,False
+fertility_rate,93,100.0,0,False
+net_migration,93,100.0,0,True
+pop_growth_pct,93,100.0,0,False
+gdp_pc_const2015_usd,92,98.9,1,False
+internet_users_pct,92,98.9,2,False
+infant_mortality_per1000,90,96.8,0,False
+exports_pct_gdp,86,92.5,1,False
+imports_pct_gdp,86,92.5,1,False
+remittances_pct_gdp,84,90.3,1,False
+secondary_enrolment_pct,78,83.9,29,False
+gini,68,73.1,31,False
+literacy_pct,52,55.9,31,False
