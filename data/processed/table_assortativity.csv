@@ -1,0 +1,11 @@
+indicator (transformed),assortativity r,chance mean,z,p (2000 perm.)
+fertility_rate,0.581,-0.023,9.9,0.0005
+life_expectancy_years,0.463,-0.025,8.4,0.0005
+infant_mortality_per1000,0.375,-0.023,6.8,0.0005
+unemployment_pct,0.209,-0.024,3.9,0.001
+internet_users_pct,0.141,-0.024,2.8,0.023
+gdp_pc_const2015_usd,0.096,-0.024,2.0,0.1344
+exports_pct_gdp,0.094,-0.021,2.0,0.1274
+rural_pop_pct,0.072,-0.025,1.7,0.2599
+remittances_pct_gdp,-0.07,-0.02,-0.9,0.2674
+population,-0.156,-0.022,-2.2,0.0155

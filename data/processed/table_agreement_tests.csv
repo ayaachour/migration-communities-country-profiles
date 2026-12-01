@@ -1,0 +1,7 @@
+communities compared with,measure,observed,chance mean,chance 95th pct,p (5000 perm.)
+World Bank region (geography),AMI,0.555,0.0,0.037,0.0002
+World Bank region (geography),ARI,0.393,0.001,0.024,0.0002
+Income group (economic level),AMI,0.12,0.0,0.033,0.0002
+Income group (economic level),ARI,0.078,0.0,0.021,0.0002
+"Attribute clusters, k-means k=3 (13 indicators)",AMI,0.16,-0.0,0.03,0.0002
+"Attribute clusters, k-means k=3 (13 indicators)",ARI,0.087,0.0,0.02,0.0002

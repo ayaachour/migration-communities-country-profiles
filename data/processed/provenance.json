@@ -1,0 +1,40 @@
+{
+  "download_date": "2026-11-30",
+  "network_source": "World Bank Global Bilateral Migration Database, year 2000, total (both sexes), migrant stocks",
+  "link_threshold": 100000,
+  "nodes": 132,
+  "edges": 295,
+  "removed_entities": [
+    "Channel Islands",
+    "Isle of Man",
+    "Kosovo",
+    "Montenegro",
+    "Serbia",
+    "zzz"
+  ],
+  "target_year": 2000,
+  "window_years": 2,
+  "indicators": {
+    "gdp_pc_const2015_usd": "NY.GDP.PCAP.KD",
+    "life_expectancy_years": "SP.DYN.LE00.IN",
+    "rural_pop_pct": "SP.RUR.TOTL.ZS",
+    "unemployment_pct": "SL.UEM.TOTL.ZS",
+    "literacy_pct": "SE.ADT.LITR.ZS",
+    "exports_pct_gdp": "NE.EXP.GNFS.ZS",
+    "imports_pct_gdp": "NE.IMP.GNFS.ZS",
+    "population": "SP.POP.TOTL",
+    "pop_growth_pct": "SP.POP.GROW",
+    "fertility_rate": "SP.DYN.TFRT.IN",
+    "infant_mortality_per1000": "SP.DYN.IMRT.IN",
+    "remittances_pct_gdp": "BX.TRF.PWKR.DT.GD.ZS",
+    "secondary_enrolment_pct": "SE.SEC.ENRR",
+    "internet_users_pct": "IT.NET.USER.ZS",
+    "gini": "SI.POV.GINI",
+    "net_migration": "SM.POP.NETM"
+  },
+  "validation_only": [
+    "net_migration"
+  ],
+  "join_key": "ISO3 (SCG mapped to SRB)",
+  "aggregates_removed_with": "World Bank country metadata (empty Region = aggregate)"
+}

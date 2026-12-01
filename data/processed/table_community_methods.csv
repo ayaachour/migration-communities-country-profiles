@@ -1,0 +1,9 @@
+method,communities,modularity,ARI vs main
+"Louvain, undirected, raw weights (MAIN)",12,0.639,1.0
+"Louvain, DIRECTED graph",12,0.641,0.91
+"Louvain, undirected, log10 weights",11,0.577,0.91
+"Louvain, undirected, no weights",11,0.574,0.91
+"Louvain, resolution 0.5 (fewer, larger)",10,0.624,0.75
+"Louvain, resolution 2.0 (more, smaller)",16,0.618,0.62
+Greedy modularity,12,0.638,0.94
+Label propagation (seed 0),21,0.624,0.77
